@@ -1,4 +1,3 @@
-import java.util.*;
 
 class Solution {
     public int[] findOrder(int numCourses, int[][] prerequisites) {
@@ -8,6 +7,7 @@ class Solution {
         }
 
         int[] indegree = new int[numCourses];
+        
         for (int[] edge : prerequisites) {
             int course = edge[0];
             int prerequisite = edge[1];
