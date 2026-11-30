@@ -72,6 +72,7 @@ Daily Progress OF DSA in leetcode
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/puneeth734/LeetcodeDSA/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/puneeth734/LeetcodeDSA/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/puneeth734/LeetcodeDSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/puneeth734/LeetcodeDSA/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/puneeth734/LeetcodeDSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/puneeth734/LeetcodeDSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/puneeth734/LeetcodeDSA/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -115,6 +116,7 @@ Daily Progress OF DSA in leetcode
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/puneeth734/LeetcodeDSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/puneeth734/LeetcodeDSA/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/puneeth734/LeetcodeDSA/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/puneeth734/LeetcodeDSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/puneeth734/LeetcodeDSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Tree
@@ -482,6 +484,7 @@ Daily Progress OF DSA in leetcode
 | [0797-all-paths-from-source-to-target](https://github.com/puneeth734/LeetcodeDSA/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/puneeth734/LeetcodeDSA/tree/master/0841-keys-and-rooms) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/puneeth734/LeetcodeDSA/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2360-longest-cycle-in-a-graph](https://github.com/puneeth734/LeetcodeDSA/tree/master/2360-longest-cycle-in-a-graph) |
 ## Sliding Window
 |  |
@@ -526,6 +529,7 @@ Daily Progress OF DSA in leetcode
 | ------- |
 | [0207-course-schedule](https://github.com/puneeth734/LeetcodeDSA/tree/master/0207-course-schedule) |
 | [0797-all-paths-from-source-to-target](https://github.com/puneeth734/LeetcodeDSA/tree/master/0797-all-paths-from-source-to-target) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/puneeth734/LeetcodeDSA/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Math
 |  |
 | ------- |
@@ -580,6 +584,7 @@ Daily Progress OF DSA in leetcode
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/puneeth734/LeetcodeDSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/puneeth734/LeetcodeDSA/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/puneeth734/LeetcodeDSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/puneeth734/LeetcodeDSA/tree/master/2409-count-days-spent-together) |
@@ -610,6 +615,7 @@ Daily Progress OF DSA in leetcode
 | ------- |
 | [0207-course-schedule](https://github.com/puneeth734/LeetcodeDSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/puneeth734/LeetcodeDSA/tree/master/0210-course-schedule-ii) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/puneeth734/LeetcodeDSA/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2360-longest-cycle-in-a-graph](https://github.com/puneeth734/LeetcodeDSA/tree/master/2360-longest-cycle-in-a-graph) |
 ## Kosaraju's Algorithm
 |  |
