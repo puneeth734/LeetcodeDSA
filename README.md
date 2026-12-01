@@ -245,6 +245,7 @@ Daily Progress OF DSA in leetcode
 | [1004-max-consecutive-ones-iii](https://github.com/puneeth734/LeetcodeDSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/puneeth734/LeetcodeDSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/puneeth734/LeetcodeDSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/puneeth734/LeetcodeDSA/tree/master/1201-ugly-number-iii) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/puneeth734/LeetcodeDSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/puneeth734/LeetcodeDSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -547,6 +548,7 @@ Daily Progress OF DSA in leetcode
 | [0445-add-two-numbers-ii](https://github.com/puneeth734/LeetcodeDSA/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/puneeth734/LeetcodeDSA/tree/master/0523-continuous-subarray-sum) |
+| [1201-ugly-number-iii](https://github.com/puneeth734/LeetcodeDSA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/puneeth734/LeetcodeDSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [2409-count-days-spent-together](https://github.com/puneeth734/LeetcodeDSA/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/puneeth734/LeetcodeDSA/tree/master/3360-stone-removal-game) |
@@ -854,6 +856,7 @@ Daily Progress OF DSA in leetcode
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/puneeth734/LeetcodeDSA/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/puneeth734/LeetcodeDSA/tree/master/1201-ugly-number-iii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -896,5 +899,22 @@ Daily Progress OF DSA in leetcode
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/puneeth734/LeetcodeDSA/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/puneeth734/LeetcodeDSA/tree/master/3411-maximum-subarray-with-equal-products) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/puneeth734/LeetcodeDSA/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/puneeth734/LeetcodeDSA/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/puneeth734/LeetcodeDSA/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/puneeth734/LeetcodeDSA/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
