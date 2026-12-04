@@ -600,6 +600,7 @@ Daily Progress OF DSA in leetcode
 | [2243-calculate-digit-sum-of-a-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/puneeth734/LeetcodeDSA/tree/master/2409-count-days-spent-together) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/puneeth734/LeetcodeDSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -750,6 +751,7 @@ Daily Progress OF DSA in leetcode
 | [0844-backspace-string-compare](https://github.com/puneeth734/LeetcodeDSA/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/puneeth734/LeetcodeDSA/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/puneeth734/LeetcodeDSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/puneeth734/LeetcodeDSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
