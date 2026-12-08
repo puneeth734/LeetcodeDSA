@@ -211,6 +211,7 @@ Daily Progress OF DSA in leetcode
 | [0733-flood-fill](https://github.com/puneeth734/LeetcodeDSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/puneeth734/LeetcodeDSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/puneeth734/LeetcodeDSA/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/puneeth734/LeetcodeDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/puneeth734/LeetcodeDSA/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/puneeth734/LeetcodeDSA/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/puneeth734/LeetcodeDSA/tree/master/0841-keys-and-rooms) |
@@ -410,6 +411,7 @@ Daily Progress OF DSA in leetcode
 | [0733-flood-fill](https://github.com/puneeth734/LeetcodeDSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/puneeth734/LeetcodeDSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/puneeth734/LeetcodeDSA/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/puneeth734/LeetcodeDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/puneeth734/LeetcodeDSA/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/puneeth734/LeetcodeDSA/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/puneeth734/LeetcodeDSA/tree/master/0841-keys-and-rooms) |
@@ -497,6 +499,7 @@ Daily Progress OF DSA in leetcode
 | [0547-number-of-provinces](https://github.com/puneeth734/LeetcodeDSA/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/puneeth734/LeetcodeDSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/puneeth734/LeetcodeDSA/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/puneeth734/LeetcodeDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/puneeth734/LeetcodeDSA/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/puneeth734/LeetcodeDSA/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/puneeth734/LeetcodeDSA/tree/master/0841-keys-and-rooms) |
@@ -667,6 +670,7 @@ Daily Progress OF DSA in leetcode
 | [0542-01-matrix](https://github.com/puneeth734/LeetcodeDSA/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/puneeth734/LeetcodeDSA/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/0678-valid-parenthesis-string) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/puneeth734/LeetcodeDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0918-maximum-sum-circular-subarray](https://github.com/puneeth734/LeetcodeDSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
@@ -811,6 +815,7 @@ Daily Progress OF DSA in leetcode
 | [0347-top-k-frequent-elements](https://github.com/puneeth734/LeetcodeDSA/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/puneeth734/LeetcodeDSA/tree/master/0451-sort-characters-by-frequency) |
 | [0743-network-delay-time](https://github.com/puneeth734/LeetcodeDSA/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/puneeth734/LeetcodeDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/puneeth734/LeetcodeDSA/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Enumeration
 |  |
@@ -944,6 +949,7 @@ Daily Progress OF DSA in leetcode
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/puneeth734/LeetcodeDSA/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/puneeth734/LeetcodeDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
