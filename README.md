@@ -46,6 +46,7 @@ Daily Progress OF DSA in leetcode
 | [0733-flood-fill](https://github.com/puneeth734/LeetcodeDSA/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/puneeth734/LeetcodeDSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/puneeth734/LeetcodeDSA/tree/master/0739-daily-temperatures) |
+| [0778-swim-in-rising-water](https://github.com/puneeth734/LeetcodeDSA/tree/master/0778-swim-in-rising-water) |
 | [0875-koko-eating-bananas](https://github.com/puneeth734/LeetcodeDSA/tree/master/0875-koko-eating-bananas) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/puneeth734/LeetcodeDSA/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0904-fruit-into-baskets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0904-fruit-into-baskets) |
@@ -210,6 +211,7 @@ Daily Progress OF DSA in leetcode
 | [0662-maximum-width-of-binary-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/puneeth734/LeetcodeDSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/puneeth734/LeetcodeDSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/puneeth734/LeetcodeDSA/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/puneeth734/LeetcodeDSA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/puneeth734/LeetcodeDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/puneeth734/LeetcodeDSA/tree/master/0797-all-paths-from-source-to-target) |
@@ -248,6 +250,7 @@ Daily Progress OF DSA in leetcode
 | [0701-insert-into-a-binary-search-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0704-binary-search](https://github.com/puneeth734/LeetcodeDSA/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/puneeth734/LeetcodeDSA/tree/master/0713-subarray-product-less-than-k) |
+| [0778-swim-in-rising-water](https://github.com/puneeth734/LeetcodeDSA/tree/master/0778-swim-in-rising-water) |
 | [0875-koko-eating-bananas](https://github.com/puneeth734/LeetcodeDSA/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/puneeth734/LeetcodeDSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/puneeth734/LeetcodeDSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -410,6 +413,7 @@ Daily Progress OF DSA in leetcode
 | [0662-maximum-width-of-binary-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/puneeth734/LeetcodeDSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/puneeth734/LeetcodeDSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/puneeth734/LeetcodeDSA/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/puneeth734/LeetcodeDSA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/puneeth734/LeetcodeDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/puneeth734/LeetcodeDSA/tree/master/0797-all-paths-from-source-to-target) |
@@ -477,6 +481,7 @@ Daily Progress OF DSA in leetcode
 | [0463-island-perimeter](https://github.com/puneeth734/LeetcodeDSA/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/puneeth734/LeetcodeDSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/puneeth734/LeetcodeDSA/tree/master/0733-flood-fill) |
+| [0778-swim-in-rising-water](https://github.com/puneeth734/LeetcodeDSA/tree/master/0778-swim-in-rising-water) |
 | [0909-snakes-and-ladders](https://github.com/puneeth734/LeetcodeDSA/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/puneeth734/LeetcodeDSA/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/puneeth734/LeetcodeDSA/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -488,6 +493,7 @@ Daily Progress OF DSA in leetcode
 | [0130-surrounded-regions](https://github.com/puneeth734/LeetcodeDSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/puneeth734/LeetcodeDSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/puneeth734/LeetcodeDSA/tree/master/0547-number-of-provinces) |
+| [0778-swim-in-rising-water](https://github.com/puneeth734/LeetcodeDSA/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/puneeth734/LeetcodeDSA/tree/master/0785-is-graph-bipartite) |
 | [1202-smallest-string-with-swaps](https://github.com/puneeth734/LeetcodeDSA/tree/master/1202-smallest-string-with-swaps) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/puneeth734/LeetcodeDSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -815,6 +821,7 @@ Daily Progress OF DSA in leetcode
 | [0347-top-k-frequent-elements](https://github.com/puneeth734/LeetcodeDSA/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/puneeth734/LeetcodeDSA/tree/master/0451-sort-characters-by-frequency) |
 | [0743-network-delay-time](https://github.com/puneeth734/LeetcodeDSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/puneeth734/LeetcodeDSA/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/puneeth734/LeetcodeDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/puneeth734/LeetcodeDSA/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Enumeration
@@ -954,4 +961,9 @@ Daily Progress OF DSA in leetcode
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/puneeth734/LeetcodeDSA/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/puneeth734/LeetcodeDSA/tree/master/0778-swim-in-rising-water) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/puneeth734/LeetcodeDSA/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
