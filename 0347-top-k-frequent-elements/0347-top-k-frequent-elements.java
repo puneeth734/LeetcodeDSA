@@ -1,4 +1,3 @@
-
 class Solution {
     public int[] topKFrequent(int[] nums, int k) {
 
@@ -8,16 +7,24 @@ class Solution {
             map.put(num, map.getOrDefault(num, 0) + 1);
         }
 
-        List<Integer> list = new ArrayList<>(map.keySet());
+        PriorityQueue<Integer> pq =
+            new PriorityQueue<>(
+                (a, b) -> map.get(a) - map.get(b)
+            );
 
-        list.sort((a, b) ->
-            map.get(b) - map.get(a)
-        );
+        for (int num : map.keySet()) {
+
+            pq.offer(num);
+
+            if (pq.size() > k) {
+                pq.poll();
+            }
+        }
 
         int[] ans = new int[k];
 
         for (int i = 0; i < k; i++) {
-            ans[i] = list.get(i);
+            ans[i] = pq.poll();
         }
 
         return ans;
