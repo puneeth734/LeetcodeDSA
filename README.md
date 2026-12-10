@@ -61,6 +61,7 @@ Daily Progress OF DSA in leetcode
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/puneeth734/LeetcodeDSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/puneeth734/LeetcodeDSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/puneeth734/LeetcodeDSA/tree/master/1019-next-greater-node-in-linked-list) |
+| [1046-last-stone-weight](https://github.com/puneeth734/LeetcodeDSA/tree/master/1046-last-stone-weight) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/puneeth734/LeetcodeDSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/puneeth734/LeetcodeDSA/tree/master/1202-smallest-string-with-swaps) |
 | [1314-matrix-block-sum](https://github.com/puneeth734/LeetcodeDSA/tree/master/1314-matrix-block-sum) |
@@ -837,6 +838,7 @@ Daily Progress OF DSA in leetcode
 | [0743-network-delay-time](https://github.com/puneeth734/LeetcodeDSA/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/puneeth734/LeetcodeDSA/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/puneeth734/LeetcodeDSA/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1046-last-stone-weight](https://github.com/puneeth734/LeetcodeDSA/tree/master/1046-last-stone-weight) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/puneeth734/LeetcodeDSA/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Enumeration
 |  |
