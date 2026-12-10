@@ -775,6 +775,7 @@ Daily Progress OF DSA in leetcode
 | [0189-rotate-array](https://github.com/puneeth734/LeetcodeDSA/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/puneeth734/LeetcodeDSA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0283-move-zeroes) |
+| [0295-find-median-from-data-stream](https://github.com/puneeth734/LeetcodeDSA/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/puneeth734/LeetcodeDSA/tree/master/0647-palindromic-substrings) |
@@ -791,6 +792,7 @@ Daily Progress OF DSA in leetcode
 | [0075-sort-colors](https://github.com/puneeth734/LeetcodeDSA/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/puneeth734/LeetcodeDSA/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/puneeth734/LeetcodeDSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/puneeth734/LeetcodeDSA/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/puneeth734/LeetcodeDSA/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/puneeth734/LeetcodeDSA/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/puneeth734/LeetcodeDSA/tree/master/0692-top-k-frequent-words) |
@@ -831,6 +833,7 @@ Daily Progress OF DSA in leetcode
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/puneeth734/LeetcodeDSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/puneeth734/LeetcodeDSA/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/puneeth734/LeetcodeDSA/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/puneeth734/LeetcodeDSA/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/puneeth734/LeetcodeDSA/tree/master/0692-top-k-frequent-words) |
@@ -868,6 +871,7 @@ Daily Progress OF DSA in leetcode
 | [0173-binary-search-tree-iterator](https://github.com/puneeth734/LeetcodeDSA/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/puneeth734/LeetcodeDSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/puneeth734/LeetcodeDSA/tree/master/0232-implement-queue-using-stacks) |
+| [0295-find-median-from-data-stream](https://github.com/puneeth734/LeetcodeDSA/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/puneeth734/LeetcodeDSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0707-design-linked-list](https://github.com/puneeth734/LeetcodeDSA/tree/master/0707-design-linked-list) |
 | [0901-online-stock-span](https://github.com/puneeth734/LeetcodeDSA/tree/master/0901-online-stock-span) |
@@ -877,6 +881,7 @@ Daily Progress OF DSA in leetcode
 ## Data Stream
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/puneeth734/LeetcodeDSA/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/puneeth734/LeetcodeDSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0901-online-stock-span](https://github.com/puneeth734/LeetcodeDSA/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/puneeth734/LeetcodeDSA/tree/master/1352-product-of-the-last-k-numbers) |
