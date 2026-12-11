@@ -629,6 +629,7 @@ Daily Progress OF DSA in leetcode
 | [3561-resulting-string-after-adjacent-removals](https://github.com/puneeth734/LeetcodeDSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/puneeth734/LeetcodeDSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/puneeth734/LeetcodeDSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -785,6 +786,7 @@ Daily Progress OF DSA in leetcode
 | [0876-middle-of-the-linked-list](https://github.com/puneeth734/LeetcodeDSA/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/puneeth734/LeetcodeDSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/puneeth734/LeetcodeDSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/puneeth734/LeetcodeDSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
