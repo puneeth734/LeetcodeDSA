@@ -1,41 +1,42 @@
 class Solution {
     public List<List<String>> partition(String s) {
-        List<List<String>> ans = new ArrayList<>();
-        List<String> path = new ArrayList<>();
+        List<List<String>> result = new ArrayList<>();
 
-        int n = s.length();
-        boolean[][] dp = new boolean[n][n];
+        backtrack(s, 0, new ArrayList<>(), result);
 
-        for (int i = n - 1; i >= 0; i--) {
-            for (int j = i; j < n; j++) {
-                if (s.charAt(i) == s.charAt(j)) {
-                    if (j - i <= 2 || dp[i + 1][j - 1]) {
-                        dp[i][j] = true;
-                    }
-                }
-            }
-        }
-        backtrack(0, s, dp, path, ans);
-        return ans;
+        return result;
     }
 
-    private void backtrack(int index, String s,boolean[][] dp, List<String> path,List<List<String>> ans) {
+    public void backtrack(String s, int start, List<String> current, List<List<String>> result) {
 
-        if (index == s.length()) {
-            ans.add(new ArrayList<>(path));
+        if (start == s.length()) {
+            result.add(new ArrayList<>(current));
             return;
         }
 
-        for (int i = index; i < s.length(); i++) {
-            if (!dp[index][i]) {
-                continue;
+        for (int end = start; end < s.length(); end++) {
+
+            String part = s.substring(start, end + 1);
+
+            if (isPalindrome(part)) {
+                current.add(part);
+                backtrack(s, end + 1, current, result);
+                current.remove(current.size() - 1);
             }
-
-            path.add(s.substring(index, i + 1));
-
-            backtrack(i + 1, s, dp, path, ans);
-
-            path.remove(path.size() - 1);
         }
+    }
+
+    public boolean isPalindrome(String str) {
+        int left = 0;
+        int right = str.length() - 1;
+
+        while (left < right) {
+            if (str.charAt(left) != str.charAt(right)) {
+                return false;
+            }
+            left++;
+            right--;
+        }
+        return true;
     }
 }
