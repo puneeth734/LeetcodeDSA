@@ -42,6 +42,7 @@ Daily Progress OF DSA in leetcode
 | [0410-split-array-largest-sum](https://github.com/puneeth734/LeetcodeDSA/tree/master/0410-split-array-largest-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/puneeth734/LeetcodeDSA/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/puneeth734/LeetcodeDSA/tree/master/0463-island-perimeter) |
+| [0473-matchsticks-to-square](https://github.com/puneeth734/LeetcodeDSA/tree/master/0473-matchsticks-to-square) |
 | [0485-max-consecutive-ones](https://github.com/puneeth734/LeetcodeDSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/puneeth734/LeetcodeDSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/puneeth734/LeetcodeDSA/tree/master/0503-next-greater-element-ii) |
@@ -574,6 +575,7 @@ Daily Progress OF DSA in leetcode
 | [0113-path-sum-ii](https://github.com/puneeth734/LeetcodeDSA/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/puneeth734/LeetcodeDSA/tree/master/0131-palindrome-partitioning) |
 | [0301-remove-invalid-parentheses](https://github.com/puneeth734/LeetcodeDSA/tree/master/0301-remove-invalid-parentheses) |
+| [0473-matchsticks-to-square](https://github.com/puneeth734/LeetcodeDSA/tree/master/0473-matchsticks-to-square) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0797-all-paths-from-source-to-target](https://github.com/puneeth734/LeetcodeDSA/tree/master/0797-all-paths-from-source-to-target) |
 ## Directed Acyclic Graph
@@ -705,6 +707,7 @@ Daily Progress OF DSA in leetcode
 | [0152-maximum-product-subarray](https://github.com/puneeth734/LeetcodeDSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/puneeth734/LeetcodeDSA/tree/master/0198-house-robber) |
 | [0410-split-array-largest-sum](https://github.com/puneeth734/LeetcodeDSA/tree/master/0410-split-array-largest-sum) |
+| [0473-matchsticks-to-square](https://github.com/puneeth734/LeetcodeDSA/tree/master/0473-matchsticks-to-square) |
 | [0509-fibonacci-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/puneeth734/LeetcodeDSA/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/puneeth734/LeetcodeDSA/tree/master/0647-palindromic-substrings) |
@@ -977,6 +980,7 @@ Daily Progress OF DSA in leetcode
 | [0078-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/puneeth734/LeetcodeDSA/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0222-count-complete-tree-nodes) |
+| [0473-matchsticks-to-square](https://github.com/puneeth734/LeetcodeDSA/tree/master/0473-matchsticks-to-square) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0847-shortest-path-visiting-all-nodes) |
 ## Iterator
@@ -986,6 +990,7 @@ Daily Progress OF DSA in leetcode
 ## Bitmask
 |  |
 | ------- |
+| [0473-matchsticks-to-square](https://github.com/puneeth734/LeetcodeDSA/tree/master/0473-matchsticks-to-square) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0847-shortest-path-visiting-all-nodes) |
 ## Number Theory
