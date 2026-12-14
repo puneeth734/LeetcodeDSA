@@ -49,6 +49,7 @@ Daily Progress OF DSA in leetcode
 | [0542-01-matrix](https://github.com/puneeth734/LeetcodeDSA/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/puneeth734/LeetcodeDSA/tree/master/0560-subarray-sum-equals-k) |
 | [0692-top-k-frequent-words](https://github.com/puneeth734/LeetcodeDSA/tree/master/0692-top-k-frequent-words) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0704-binary-search](https://github.com/puneeth734/LeetcodeDSA/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/puneeth734/LeetcodeDSA/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/puneeth734/LeetcodeDSA/tree/master/0724-find-pivot-index) |
@@ -573,6 +574,7 @@ Daily Progress OF DSA in leetcode
 | [0113-path-sum-ii](https://github.com/puneeth734/LeetcodeDSA/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/puneeth734/LeetcodeDSA/tree/master/0131-palindrome-partitioning) |
 | [0301-remove-invalid-parentheses](https://github.com/puneeth734/LeetcodeDSA/tree/master/0301-remove-invalid-parentheses) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0797-all-paths-from-source-to-target](https://github.com/puneeth734/LeetcodeDSA/tree/master/0797-all-paths-from-source-to-target) |
 ## Directed Acyclic Graph
 |  |
@@ -707,6 +709,7 @@ Daily Progress OF DSA in leetcode
 | [0542-01-matrix](https://github.com/puneeth734/LeetcodeDSA/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/puneeth734/LeetcodeDSA/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/0678-valid-parenthesis-string) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/puneeth734/LeetcodeDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0918-maximum-sum-circular-subarray](https://github.com/puneeth734/LeetcodeDSA/tree/master/0918-maximum-sum-circular-subarray) |
@@ -934,6 +937,7 @@ Daily Progress OF DSA in leetcode
 | ------- |
 | [0070-climbing-stairs](https://github.com/puneeth734/LeetcodeDSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0509-fibonacci-number) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Combinatorics
 |  |
 | ------- |
@@ -973,6 +977,7 @@ Daily Progress OF DSA in leetcode
 | [0078-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/puneeth734/LeetcodeDSA/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0222-count-complete-tree-nodes) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0847-shortest-path-visiting-all-nodes) |
 ## Iterator
 |  |
@@ -981,6 +986,7 @@ Daily Progress OF DSA in leetcode
 ## Bitmask
 |  |
 | ------- |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0847-shortest-path-visiting-all-nodes) |
 ## Number Theory
 |  |
