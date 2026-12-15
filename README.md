@@ -179,6 +179,7 @@ Daily Progress OF DSA in leetcode
 | [0703-kth-largest-element-in-a-stream](https://github.com/puneeth734/LeetcodeDSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/puneeth734/LeetcodeDSA/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
+| [0894-all-possible-full-binary-trees](https://github.com/puneeth734/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/0993-cousins-in-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/puneeth734/LeetcodeDSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -324,6 +325,7 @@ Daily Progress OF DSA in leetcode
 | [0703-kth-largest-element-in-a-stream](https://github.com/puneeth734/LeetcodeDSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/puneeth734/LeetcodeDSA/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
+| [0894-all-possible-full-binary-trees](https://github.com/puneeth734/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/0993-cousins-in-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/puneeth734/LeetcodeDSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -715,6 +717,7 @@ Daily Progress OF DSA in leetcode
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/puneeth734/LeetcodeDSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [0894-all-possible-full-binary-trees](https://github.com/puneeth734/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
 | [0918-maximum-sum-circular-subarray](https://github.com/puneeth734/LeetcodeDSA/tree/master/0918-maximum-sum-circular-subarray) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/puneeth734/LeetcodeDSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -934,6 +937,7 @@ Daily Progress OF DSA in leetcode
 | [0234-palindrome-linked-list](https://github.com/puneeth734/LeetcodeDSA/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0509-fibonacci-number) |
+| [0894-all-possible-full-binary-trees](https://github.com/puneeth734/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
 | [2487-remove-nodes-from-linked-list](https://github.com/puneeth734/LeetcodeDSA/tree/master/2487-remove-nodes-from-linked-list) |
 ## Memoization
 |  |
@@ -941,6 +945,7 @@ Daily Progress OF DSA in leetcode
 | [0070-climbing-stairs](https://github.com/puneeth734/LeetcodeDSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0509-fibonacci-number) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0894-all-possible-full-binary-trees](https://github.com/puneeth734/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
 ## Combinatorics
 |  |
 | ------- |
