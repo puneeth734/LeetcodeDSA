@@ -37,6 +37,7 @@ Daily Progress OF DSA in leetcode
 | [0209-minimum-size-subarray-sum](https://github.com/puneeth734/LeetcodeDSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/puneeth734/LeetcodeDSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/puneeth734/LeetcodeDSA/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/puneeth734/LeetcodeDSA/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/puneeth734/LeetcodeDSA/tree/master/0410-split-array-largest-sum) |
@@ -113,6 +114,7 @@ Daily Progress OF DSA in leetcode
 | [0142-linked-list-cycle-ii](https://github.com/puneeth734/LeetcodeDSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/puneeth734/LeetcodeDSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/puneeth734/LeetcodeDSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/puneeth734/LeetcodeDSA/tree/master/0347-top-k-frequent-elements) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/puneeth734/LeetcodeDSA/tree/master/0451-sort-characters-by-frequency) |
@@ -259,6 +261,7 @@ Daily Progress OF DSA in leetcode
 | [0222-count-complete-tree-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/puneeth734/LeetcodeDSA/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0268-missing-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/puneeth734/LeetcodeDSA/tree/master/0410-split-array-largest-sum) |
 | [0450-delete-node-in-a-bst](https://github.com/puneeth734/LeetcodeDSA/tree/master/0450-delete-node-in-a-bst) |
 | [0538-convert-bst-to-greater-tree](https://github.com/puneeth734/LeetcodeDSA/tree/master/0538-convert-bst-to-greater-tree) |
@@ -600,6 +603,7 @@ Daily Progress OF DSA in leetcode
 | [0150-evaluate-reverse-polish-notation](https://github.com/puneeth734/LeetcodeDSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/puneeth734/LeetcodeDSA/tree/master/0189-rotate-array) |
 | [0227-basic-calculator-ii](https://github.com/puneeth734/LeetcodeDSA/tree/master/0227-basic-calculator-ii) |
+| [0268-missing-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0268-missing-number) |
 | [0445-add-two-numbers-ii](https://github.com/puneeth734/LeetcodeDSA/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/puneeth734/LeetcodeDSA/tree/master/0523-continuous-subarray-sum) |
@@ -831,6 +835,7 @@ Daily Progress OF DSA in leetcode
 | [0075-sort-colors](https://github.com/puneeth734/LeetcodeDSA/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/puneeth734/LeetcodeDSA/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/puneeth734/LeetcodeDSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/puneeth734/LeetcodeDSA/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/puneeth734/LeetcodeDSA/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/puneeth734/LeetcodeDSA/tree/master/0451-sort-characters-by-frequency) |
@@ -991,6 +996,7 @@ Daily Progress OF DSA in leetcode
 | [0078-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/puneeth734/LeetcodeDSA/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0268-missing-number) |
 | [0473-matchsticks-to-square](https://github.com/puneeth734/LeetcodeDSA/tree/master/0473-matchsticks-to-square) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0847-shortest-path-visiting-all-nodes) |
