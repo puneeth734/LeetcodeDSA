@@ -1000,6 +1000,7 @@ Daily Progress OF DSA in leetcode
 | [0222-count-complete-tree-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0268-missing-number) |
 | [0473-matchsticks-to-square](https://github.com/puneeth734/LeetcodeDSA/tree/master/0473-matchsticks-to-square) |
+| [0693-binary-number-with-alternating-bits](https://github.com/puneeth734/LeetcodeDSA/tree/master/0693-binary-number-with-alternating-bits) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/puneeth734/LeetcodeDSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/puneeth734/LeetcodeDSA/tree/master/0847-shortest-path-visiting-all-nodes) |
 ## Iterator
