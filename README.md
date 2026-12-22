@@ -652,6 +652,7 @@ Daily Progress OF DSA in leetcode
 | [1202-smallest-string-with-swaps](https://github.com/puneeth734/LeetcodeDSA/tree/master/1202-smallest-string-with-swaps) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/puneeth734/LeetcodeDSA/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/puneeth734/LeetcodeDSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/puneeth734/LeetcodeDSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -935,6 +936,7 @@ Daily Progress OF DSA in leetcode
 | ------- |
 | [0735-asteroid-collision](https://github.com/puneeth734/LeetcodeDSA/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/puneeth734/LeetcodeDSA/tree/master/0844-backspace-string-compare) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/puneeth734/LeetcodeDSA/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/puneeth734/LeetcodeDSA/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -950,6 +952,7 @@ Daily Progress OF DSA in leetcode
 | [0394-decode-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/puneeth734/LeetcodeDSA/tree/master/0509-fibonacci-number) |
 | [0894-all-possible-full-binary-trees](https://github.com/puneeth734/LeetcodeDSA/tree/master/0894-all-possible-full-binary-trees) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/puneeth734/LeetcodeDSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [2487-remove-nodes-from-linked-list](https://github.com/puneeth734/LeetcodeDSA/tree/master/2487-remove-nodes-from-linked-list) |
 ## Memoization
 |  |
